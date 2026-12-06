@@ -1,0 +1,491 @@
+{
+  "selected_model": "Poisson gradient boosting",
+  "selection_metric": "validation service-area RMSE",
+  "train_start": "2025-01-06",
+  "train_end": "2026-04-27",
+  "train_weeks": 69,
+  "train_rows_after_four_week_warmup": 13260,
+  "validation_start": "2026-05-04",
+  "validation_end": "2026-07-06",
+  "validation_weeks": 10,
+  "validation_rows": 2040,
+  "test_start": "2026-07-13",
+  "test_end": "2026-11-23",
+  "test_weeks": 20,
+  "test_rows": 4080,
+  "forecast_week": "2026-11-30",
+  "forecast_total": 68.20529988188042,
+  "eda": {
+    "seasonality_by_year": {
+      "2025": {
+        "may_aug_mean": 106.6470588235294,
+        "other_mean": 67.4
+      },
+      "2026": {
+        "may_aug_mean": 102.94444444444444,
+        "other_mean": 67.62068965517241
+      }
+    },
+    "service_totals": {
+      "AC Repair": 252,
+      "Pest Control": 259,
+      "Carpenter": 272,
+      "Mobile Top-up": 323,
+      "Physiotherapy Session": 384,
+      "Coding Class": 390,
+      "Internet Bill": 430,
+      "Dental Check-up": 480,
+      "Quran Tutor": 506,
+      "Electricity Bill": 508,
+      "Lab Test at Home": 515,
+      "Gas Bill": 516,
+      "Electrician": 542,
+      "Plumber": 579,
+      "Deep Cleaning": 648,
+      "GP Consultation": 691,
+      "Home Tutor (Math)": 691
+    },
+    "zero_rows": 13726,
+    "zero_pct": 67.9639532580709,
+    "sparsity_pct_by_service_area": {
+      "AC Repair": {
+        "Clifton": 85.85858585858585,
+        "DHA": 78.78787878787878,
+        "FB Area": 85.85858585858585,
+        "Gulistan-e-Johar": 80.8080808080808,
+        "Gulshan-e-Iqbal": 86.86868686868688,
+        "Korangi": 79.7979797979798,
+        "Lyari": 81.81818181818183,
+        "Malir": 77.77777777777779,
+        "Nazimabad": 82.82828282828282,
+        "North Nazimabad": 82.82828282828282,
+        "PECHS": 85.85858585858585,
+        "Saddar": 74.74747474747475
+      },
+      "Carpenter": {
+        "Clifton": 76.76767676767676,
+        "DHA": 75.75757575757575,
+        "FB Area": 77.77777777777779,
+        "Gulistan-e-Johar": 81.81818181818183,
+        "Gulshan-e-Iqbal": 80.8080808080808,
+        "Korangi": 81.81818181818183,
+        "Lyari": 80.8080808080808,
+        "Malir": 70.70707070707071,
+        "Nazimabad": 82.82828282828282,
+        "North Nazimabad": 78.78787878787878,
+        "PECHS": 80.8080808080808,
+        "Saddar": 80.8080808080808
+      },
+      "Coding Class": {
+        "Clifton": 73.73737373737373,
+        "DHA": 74.74747474747475,
+        "FB Area": 60.60606060606061,
+        "Gulistan-e-Johar": 69.6969696969697,
+        "Gulshan-e-Iqbal": 72.72727272727273,
+        "Korangi": 70.70707070707071,
+        "Lyari": 76.76767676767676,
+        "Malir": 66.66666666666666,
+        "Nazimabad": 74.74747474747475,
+        "North Nazimabad": 71.71717171717171,
+        "PECHS": 70.70707070707071,
+        "Saddar": 76.76767676767676
+      },
+      "Deep Cleaning": {
+        "Clifton": 59.59595959595959,
+        "DHA": 59.59595959595959,
+        "FB Area": 61.61616161616161,
+        "Gulistan-e-Johar": 51.515151515151516,
+        "Gulshan-e-Iqbal": 61.61616161616161,
+        "Korangi": 49.494949494949495,
+        "Lyari": 56.56565656565656,
+        "Malir": 60.60606060606061,
+        "Nazimabad": 65.65656565656566,
+        "North Nazimabad": 61.61616161616161,
+        "PECHS": 59.59595959595959,
+        "Saddar": 61.61616161616161
+      },
+      "Dental Check-up": {
+        "Clifton": 72.72727272727273,
+        "DHA": 66.66666666666666,
+        "FB Area": 64.64646464646465,
+        "Gulistan-e-Johar": 56.56565656565656,
+        "Gulshan-e-Iqbal": 72.72727272727273,
+        "Korangi": 68.68686868686868,
+        "Lyari": 71.71717171717171,
+        "Malir": 65.65656565656566,
+        "Nazimabad": 72.72727272727273,
+        "North Nazimabad": 63.63636363636363,
+        "PECHS": 69.6969696969697,
+        "Saddar": 71.71717171717171
+      },
+      "Electrician": {
+        "Clifton": 54.54545454545454,
+        "DHA": 59.59595959595959,
+        "FB Area": 56.56565656565656,
+        "Gulistan-e-Johar": 68.68686868686868,
+        "Gulshan-e-Iqbal": 64.64646464646465,
+        "Korangi": 55.55555555555556,
+        "Lyari": 68.68686868686868,
+        "Malir": 69.6969696969697,
+        "Nazimabad": 66.66666666666666,
+        "North Nazimabad": 62.62626262626263,
+        "PECHS": 70.70707070707071,
+        "Saddar": 58.58585858585859
+      },
+      "Electricity Bill": {
+        "Clifton": 60.60606060606061,
+        "DHA": 63.63636363636363,
+        "FB Area": 71.71717171717171,
+        "Gulistan-e-Johar": 63.63636363636363,
+        "Gulshan-e-Iqbal": 70.70707070707071,
+        "Korangi": 60.60606060606061,
+        "Lyari": 64.64646464646465,
+        "Malir": 67.67676767676768,
+        "Nazimabad": 64.64646464646465,
+        "North Nazimabad": 59.59595959595959,
+        "PECHS": 61.61616161616161,
+        "Saddar": 67.67676767676768
+      },
+      "GP Consultation": {
+        "Clifton": 62.62626262626263,
+        "DHA": 51.515151515151516,
+        "FB Area": 61.61616161616161,
+        "Gulistan-e-Johar": 55.55555555555556,
+        "Gulshan-e-Iqbal": 64.64646464646465,
+        "Korangi": 53.535353535353536,
+        "Lyari": 52.52525252525253,
+        "Malir": 51.515151515151516,
+        "Nazimabad": 59.59595959595959,
+        "North Nazimabad": 50.505050505050505,
+        "PECHS": 58.58585858585859,
+        "Saddar": 50.505050505050505
+      },
+      "Gas Bill": {
+        "Clifton": 67.67676767676768,
+        "DHA": 64.64646464646465,
+        "FB Area": 58.58585858585859,
+        "Gulistan-e-Johar": 62.62626262626263,
+        "Gulshan-e-Iqbal": 69.6969696969697,
+        "Korangi": 51.515151515151516,
+        "Lyari": 61.61616161616161,
+        "Malir": 71.71717171717171,
+        "Nazimabad": 69.6969696969697,
+        "North Nazimabad": 61.61616161616161,
+        "PECHS": 69.6969696969697,
+        "Saddar": 64.64646464646465
+      },
+      "Home Tutor (Math)": {
+        "Clifton": 61.61616161616161,
+        "DHA": 56.56565656565656,
+        "FB Area": 49.494949494949495,
+        "Gulistan-e-Johar": 55.55555555555556,
+        "Gulshan-e-Iqbal": 57.57575757575758,
+        "Korangi": 45.45454545454545,
+        "Lyari": 59.59595959595959,
+        "Malir": 60.60606060606061,
+        "Nazimabad": 65.65656565656566,
+        "North Nazimabad": 58.58585858585859,
+        "PECHS": 58.58585858585859,
+        "Saddar": 56.56565656565656
+      },
+      "Internet Bill": {
+        "Clifton": 71.71717171717171,
+        "DHA": 61.61616161616161,
+        "FB Area": 74.74747474747475,
+        "Gulistan-e-Johar": 74.74747474747475,
+        "Gulshan-e-Iqbal": 61.61616161616161,
+        "Korangi": 65.65656565656566,
+        "Lyari": 70.70707070707071,
+        "Malir": 71.71717171717171,
+        "Nazimabad": 73.73737373737373,
+        "North Nazimabad": 71.71717171717171,
+        "PECHS": 69.6969696969697,
+        "Saddar": 74.74747474747475
+      },
+      "Lab Test at Home": {
+        "Clifton": 61.61616161616161,
+        "DHA": 58.58585858585859,
+        "FB Area": 68.68686868686868,
+        "Gulistan-e-Johar": 57.57575757575758,
+        "Gulshan-e-Iqbal": 58.58585858585859,
+        "Korangi": 61.61616161616161,
+        "Lyari": 68.68686868686868,
+        "Malir": 63.63636363636363,
+        "Nazimabad": 68.68686868686868,
+        "North Nazimabad": 68.68686868686868,
+        "PECHS": 65.65656565656566,
+        "Saddar": 61.61616161616161
+      },
+      "Mobile Top-up": {
+        "Clifton": 71.71717171717171,
+        "DHA": 71.71717171717171,
+        "FB Area": 71.71717171717171,
+        "Gulistan-e-Johar": 85.85858585858585,
+        "Gulshan-e-Iqbal": 76.76767676767676,
+        "Korangi": 80.8080808080808,
+        "Lyari": 72.72727272727273,
+        "Malir": 71.71717171717171,
+        "Nazimabad": 75.75757575757575,
+        "North Nazimabad": 77.77777777777779,
+        "PECHS": 86.86868686868688,
+        "Saddar": 73.73737373737373
+      },
+      "Pest Control": {
+        "Clifton": 76.76767676767676,
+        "DHA": 78.78787878787878,
+        "FB Area": 77.77777777777779,
+        "Gulistan-e-Johar": 78.78787878787878,
+        "Gulshan-e-Iqbal": 78.78787878787878,
+        "Korangi": 75.75757575757575,
+        "Lyari": 84.84848484848484,
+        "Malir": 81.81818181818183,
+        "Nazimabad": 78.78787878787878,
+        "North Nazimabad": 82.82828282828282,
+        "PECHS": 88.88888888888889,
+        "Saddar": 81.81818181818183
+      },
+      "Physiotherapy Session": {
+        "Clifton": 71.71717171717171,
+        "DHA": 74.74747474747475,
+        "FB Area": 72.72727272727273,
+        "Gulistan-e-Johar": 68.68686868686868,
+        "Gulshan-e-Iqbal": 72.72727272727273,
+        "Korangi": 70.70707070707071,
+        "Lyari": 70.70707070707071,
+        "Malir": 70.70707070707071,
+        "Nazimabad": 74.74747474747475,
+        "North Nazimabad": 76.76767676767676,
+        "PECHS": 78.78787878787878,
+        "Saddar": 76.76767676767676
+      },
+      "Plumber": {
+        "Clifton": 66.66666666666666,
+        "DHA": 65.65656565656566,
+        "FB Area": 53.535353535353536,
+        "Gulistan-e-Johar": 61.61616161616161,
+        "Gulshan-e-Iqbal": 55.55555555555556,
+        "Korangi": 53.535353535353536,
+        "Lyari": 57.57575757575758,
+        "Malir": 64.64646464646465,
+        "Nazimabad": 66.66666666666666,
+        "North Nazimabad": 60.60606060606061,
+        "PECHS": 64.64646464646465,
+        "Saddar": 62.62626262626263
+      },
+      "Quran Tutor": {
+        "Clifton": 68.68686868686868,
+        "DHA": 65.65656565656566,
+        "FB Area": 67.67676767676768,
+        "Gulistan-e-Johar": 60.60606060606061,
+        "Gulshan-e-Iqbal": 65.65656565656566,
+        "Korangi": 54.54545454545454,
+        "Lyari": 61.61616161616161,
+        "Malir": 55.55555555555556,
+        "Nazimabad": 73.73737373737373,
+        "North Nazimabad": 60.60606060606061,
+        "PECHS": 68.68686868686868,
+        "Saddar": 74.74747474747475
+      }
+    }
+  },
+  "metrics": [
+    {
+      "split": "validation",
+      "model": "Always zero",
+      "level": "service_area",
+      "mae": 0.5147058823529411,
+      "rmse": 0.9026105928654622,
+      "wape_pct": 100.0
+    },
+    {
+      "split": "validation",
+      "model": "Always zero",
+      "level": "aggregate",
+      "mae": 105.0,
+      "rmse": 105.46942684967999,
+      "wape_pct": 100.0
+    },
+    {
+      "split": "validation",
+      "model": "Previous week",
+      "level": "service_area",
+      "mae": 0.6612745098039216,
+      "rmse": 1.0143577123615963,
+      "wape_pct": 128.47619047619048
+    },
+    {
+      "split": "validation",
+      "model": "Previous week",
+      "level": "aggregate",
+      "mae": 18.1,
+      "rmse": 22.024985811573185,
+      "wape_pct": 17.238095238095237
+    },
+    {
+      "split": "validation",
+      "model": "Four-week average",
+      "level": "service_area",
+      "mae": 0.6022058823529411,
+      "rmse": 0.804323488721922,
+      "wape_pct": 117.0
+    },
+    {
+      "split": "validation",
+      "model": "Four-week average",
+      "level": "aggregate",
+      "mae": 18.5,
+      "rmse": 21.597164165695457,
+      "wape_pct": 17.61904761904762
+    },
+    {
+      "split": "validation",
+      "model": "Seasonal naive",
+      "level": "service_area",
+      "mae": 0.6872549019607843,
+      "rmse": 1.014116054773328,
+      "wape_pct": 133.52380952380952
+    },
+    {
+      "split": "validation",
+      "model": "Seasonal naive",
+      "level": "aggregate",
+      "mae": 9.6,
+      "rmse": 11.269427669584644,
+      "wape_pct": 9.142857142857142
+    },
+    {
+      "split": "validation",
+      "model": "Poisson regression",
+      "level": "service_area",
+      "mae": 0.6029133640391532,
+      "rmse": 0.7364827248811784,
+      "wape_pct": 117.13745358474976
+    },
+    {
+      "split": "validation",
+      "model": "Poisson regression",
+      "level": "aggregate",
+      "mae": 16.667880691904628,
+      "rmse": 18.787496823493353,
+      "wape_pct": 15.874172087528219
+    },
+    {
+      "split": "validation",
+      "model": "Poisson gradient boosting",
+      "level": "service_area",
+      "mae": 0.6030529792463019,
+      "rmse": 0.7279819966446095,
+      "wape_pct": 117.16457882499577
+    },
+    {
+      "split": "validation",
+      "model": "Poisson gradient boosting",
+      "level": "aggregate",
+      "mae": 11.18279195595406,
+      "rmse": 14.689881852198397,
+      "wape_pct": 10.65027805328958
+    },
+    {
+      "split": "test",
+      "model": "Always zero",
+      "level": "service_area",
+      "mae": 0.4024509803921569,
+      "rmse": 0.7605467589497832,
+      "wape_pct": 100.0
+    },
+    {
+      "split": "test",
+      "model": "Always zero",
+      "level": "aggregate",
+      "mae": 82.1,
+      "rmse": 84.3617211773207,
+      "wape_pct": 100.0
+    },
+    {
+      "split": "test",
+      "model": "Previous week",
+      "level": "service_area",
+      "mae": 0.5573529411764706,
+      "rmse": 0.8845071741803289,
+      "wape_pct": 138.48964677222898
+    },
+    {
+      "split": "test",
+      "model": "Previous week",
+      "level": "aggregate",
+      "mae": 9.6,
+      "rmse": 14.20915198032592,
+      "wape_pct": 11.69305724725944
+    },
+    {
+      "split": "test",
+      "model": "Four-week average",
+      "level": "service_area",
+      "mae": 0.5317401960784314,
+      "rmse": 0.7064131990861562,
+      "wape_pct": 132.12545676004873
+    },
+    {
+      "split": "test",
+      "model": "Four-week average",
+      "level": "aggregate",
+      "mae": 8.75,
+      "rmse": 13.192327315527006,
+      "wape_pct": 10.657734470158344
+    },
+    {
+      "split": "test",
+      "model": "Seasonal naive",
+      "level": "service_area",
+      "mae": 0.5656862745098039,
+      "rmse": 0.9026105928654622,
+      "wape_pct": 140.56029232643118
+    },
+    {
+      "split": "test",
+      "model": "Seasonal naive",
+      "level": "aggregate",
+      "mae": 8.4,
+      "rmse": 11.704699910719626,
+      "wape_pct": 10.23142509135201
+    },
+    {
+      "split": "test",
+      "model": "Poisson regression",
+      "level": "service_area",
+      "mae": 0.5216219208586409,
+      "rmse": 0.6352040809965341,
+      "wape_pct": 129.6112933680423
+    },
+    {
+      "split": "test",
+      "model": "Poisson regression",
+      "level": "aggregate",
+      "mae": 10.233894993965945,
+      "rmse": 12.25479207391017,
+      "wape_pct": 12.465158336133916
+    },
+    {
+      "split": "test",
+      "model": "Poisson gradient boosting",
+      "level": "service_area",
+      "mae": 0.5176932181082269,
+      "rmse": 0.6358673044437518,
+      "wape_pct": 128.6350992619711
+    },
+    {
+      "split": "test",
+      "model": "Poisson gradient boosting",
+      "level": "aggregate",
+      "mae": 7.042503409751435,
+      "rmse": 11.655846190047228,
+      "wape_pct": 8.577957868150348
+    }
+  ],
+  "limitations": [
+    "Sparse demand can reward zero forecasts under MAE even when all demand is missed.",
+    "Aggregate errors can cancel across pairs. Service-area metrics measure local accuracy.",
+    "The panel is synthetic and covers fewer than two years of complete weeks.",
+    "Learners remain trained on the original training period for evaluation and next-week scoring."
+  ]
+}

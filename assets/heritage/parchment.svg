@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" preserveAspectRatio="none">
+ <defs>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".69" numOctaves="3" seed="19"/><feColorMatrix type="saturate" values="0"/></filter>
+  <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="4" seed="7" result="warp"/><feDisplacementMap in="SourceGraphic" in2="warp" scale="30" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <pattern id="fibres" width="112" height="95" patternUnits="userSpaceOnUse" fill="none" stroke-linecap="round">
+   <path d="M5 12l13 1m60 17q7 3 11 2M30 48l22-1m32 22 9-2M6 88l10-2m43-8 13 3" stroke="#775438" stroke-width=".65" opacity=".26"/>
+   <path d="M22 25l9 2m42-17 14-1M13 69l17 1m59 13 12-3M53 50l8 2" stroke="#fff1d0" stroke-width="1" opacity=".54"/>
+  </pattern>
+ </defs>
+ <path fill="#E8D3AB" d="M0 0h1400v1000H0z"/>
+ <g filter="url(#rough)">
+  <path fill="#F3E5C9" opacity=".67" d="M146 80Q390 25 708 109t558-57l49 292-54 205 47 208-109 167-310-41-195 36-183-43-316 46L94 687l49-201-40-208z"/>
+  <path fill="#BA925D" opacity=".25" d="M0 0h301q-48 82-131 112t-39 112L70 352 4 389zm1400 592-85 81-84 7-34 109-111 143-97 68h411z"/>
+  <path fill="#B38853" opacity=".15" d="M0 592q107 29 150 107t196 97q70 42 91 204H0zm1400-592h-348q29 107 160 145l84 99 104 86z"/>
+  <path fill="#987346" opacity=".30" d="M0 0h1400v1000H0zm32 25 6 105-8 90 11 79-10 102 6 125-8 167 2 171 16 105 241 5 222-3 191 6 160-9 209 3 298-6 17-146-14-144 14-201-9-163 10-118-16-190-139-7-252 10-216-11-185 6-242-6-196 10z" fill-rule="evenodd"/>
+ </g>
+ <rect width="1400" height="1000" filter="url(#grain)" opacity=".16" style="mix-blend-mode:multiply"/>
+ <rect width="1400" height="1000" fill="url(#fibres)" opacity=".68"/>
+ <g fill="none" stroke="#9a612c" filter="url(#rough)" opacity=".17">
+  <ellipse cx="1310" cy="178" rx="121" ry="92" stroke-width="10" transform="rotate(-17 1310 178)"/>
+  <ellipse cx="1310" cy="178" rx="111" ry="86" stroke-width="3" transform="rotate(-17 1310 178)"/>
+  <ellipse cx="95" cy="791" rx="82" ry="72" stroke-width="7" transform="rotate(19 95 791)"/>
+  <ellipse cx="95" cy="791" rx="72" ry="65" stroke-width="2" transform="rotate(19 95 791)"/>
+ </g>
+ <g fill="none" stroke="#63452c" stroke-width="2" opacity=".27">
+  <path id="corner" d="M23 134V24h122m-106 84V40h78m-77 50c67 9 65-51 32-46-18 3-17 24-5 27 14 3 24-11 17-20m-45 55c23 1 40 10 45 31m-43-95c-1 25 15 42 38 44m-40-44 25 25"/>
+  <use href="#corner" transform="translate(1400 0) scale(-1 1)"/><use href="#corner" transform="translate(0 1000) scale(1 -1)"/><use href="#corner" transform="translate(1400 1000) scale(-1 -1)"/>
+ </g>
+</svg>

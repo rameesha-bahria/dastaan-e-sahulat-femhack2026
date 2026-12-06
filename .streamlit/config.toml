@@ -1,0 +1,25 @@
+[theme]
+base = "light"
+primaryColor = "#294532"
+backgroundColor = "#F3E5C9"
+secondaryBackgroundColor = "#E8D3AB"
+textColor = "#493421"
+font = "sans serif"
+headingFont = "Georgia, serif"
+borderColor = "#987346"
+dataframeBorderColor = "#AA8B62"
+dataframeHeaderBackgroundColor = "#E8D3AB"
+showWidgetBorder = true
+
+[theme.sidebar]
+primaryColor = "#E8D3AB"
+backgroundColor = "#3B281C"
+secondaryBackgroundColor = "#5C402C"
+textColor = "#F3E5C9"
+borderColor = "#987346"
+
+[server]
+maxUploadSize = 10
+
+[browser]
+gatherUsageStats = false

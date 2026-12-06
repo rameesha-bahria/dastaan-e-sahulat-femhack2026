@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1050" preserveAspectRatio="none">
+<!-- Original sketches: Frere Hall, Empress Market, Mazar-e-Quaid, Minar-e-Pakistan and a carved arch. -->
+<g stroke="#725034" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".40">
+ <g transform="translate(14 415)">
+  <path d="M0 83h109m-98-3V48l15-12 16 12v32m1 0V29l10-12 10 12v51M53 17V3m11 77V50l15-10 20 10v30M7 52h36m20 3h40M26 36V25m53 15V31m-29 6h7v11h-7zm0 18h7v12h-7z"/>
+  <path d="M17 79V64q4-11 8 0v15m5 0V64q4-11 8 0v15m31 1V65q4-10 8 0v15m6 0V65q4-10 8 0v15M5 88h96m-78 3h73M3 70H0m103-10h5"/>
+ </g>
+ <g transform="translate(1275 310)">
+  <path d="M0 99h113M8 95V65l18-13 18 13v30m27 0V65l18-13 18 13v30M44 95V40h27v55M48 40V27l9-16 10 16v13M57 11V1m-13 31h27m-24 22h21m-25 15H5m66 0h41m-60 26V82q5-12 11 0v13"/>
+  <circle cx="57.5" cy="46" r="5"/><path d="M58 42v4l2 2M13 95V78h8v17m7 0V78h8v17m42 0V78h8v17m8 0V78h8v17M3 103h113"/>
+ </g>
+ <g transform="translate(1290 650)">
+  <path d="M0 75h105M8 70h90M15 65h76M25 65V36h57v29M19 36h67M29 35q3-20 24-28 21 8 25 28M53 7V2m-8 62V52q8-16 16 0v12M2 80l21-1m67 1 15 1"/>
+  <path d="M31 44v16m5-16v14m41-14v16m-5-16v14M26 64h56"/>
+ </g>
+ <g transform="translate(38 788)">
+  <path d="M4 144h88m-76-5h59l-10-8H28zm19-9 9-17 4-65-2-16 3-13 3 13-2 16 4 65 9 17M49 19V7m-4 23h8m-10 10h12m-11 15h10m-11 6h12m-17 51h25m-28 9h31m-38 10h48"/>
+  <path d="M42 128 48 74l5 54M19 148h58"/>
+ </g>
+ <g transform="translate(16 226)">
+  <path d="M1 99h85M8 97V20h68v77M15 91V28h54v64m-48 0V56q11-6 12-14 7-1 9-8 2 7 9 8 1 8 12 14v36M6 16h72M24 79h34M4 103h80M34 67h16m-8-8v15"/>
+ </g>
+</g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 1100" preserveAspectRatio="none">
+ <defs>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".45 .68" numOctaves="4" seed="5"/><feColorMatrix type="saturate" values="0"/></filter>
+  <pattern id="pores" width="140" height="127" patternUnits="userSpaceOnUse" fill="none" stroke="#B19572" stroke-width=".55" opacity=".38"><path d="m6 16 3 10 29 4 8 7m20-31 6 16-4 12m20 6 10 3 7-11 27-5m-98 23-4 13 16 12-5 10m30-43 11 13-4 17 11 10m34-19-12 16 6 13m-102 1 13 8 2 18m27-17 13 6 9 12m29-18 13 4 7 15"/></pattern>
+ </defs>
+ <path fill="#3B281C" d="M0 0h330v1100H0z"/>
+ <path fill="#684532" opacity=".43" d="m23 0 175 0 38 133-36 197 28 161-33 135 45 170-42 304H39L60 900 24 747l19-251L17 317z"/>
+ <path fill="#20150e" opacity=".45" d="M0 0h21v1100H0zm301 0h29v1100h-29z"/>
+ <rect width="330" height="1100" filter="url(#grain)" opacity=".24" style="mix-blend-mode:overlay"/>
+ <rect width="330" height="1100" fill="url(#pores)" opacity=".45"/>
+ <path d="M11 30v1040m307-1040v1040" stroke="#b88c55" stroke-dasharray="2 5" opacity=".52"/>
+ <path d="M6 2v1096m319-1096v1096" stroke="#d5a768" opacity=".30"/>
+</svg>
